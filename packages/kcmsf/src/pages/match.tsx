@@ -198,7 +198,7 @@ export const Match = () => {
               <Box flex={1}>
                 <Button
                   variant="transparent"
-                  color={leftDisplayedColor}
+                  c={leftDisplayedColor}
                   leftSection={<IconRotate />}
                   size="xl"
                   fw="normal"
@@ -212,7 +212,7 @@ export const Match = () => {
               <Box flex={1}>
                 <Button
                   variant="transparent"
-                  color={rightDisplayedColor}
+                  c={rightDisplayedColor}
                   leftSection={<IconRotate />}
                   size="xl"
                   fw="normal"
@@ -230,7 +230,7 @@ export const Match = () => {
               onClick={flip}
               variant="subtle"
               size="compact-sm"
-              color="violet"
+              color="violet.6"
               leftSection={<IconSwitchHorizontal size={14} />}
             >
               左右を反転
