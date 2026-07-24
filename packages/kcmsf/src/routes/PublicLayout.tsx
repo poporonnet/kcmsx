@@ -4,7 +4,7 @@ import { Outlet } from "react-router-dom";
 import { PublicHeader } from "../components/PublicHeader.tsx";
 
 export const PublicLayout = () => {
-  const pinned = useHeadroom({ fixedAt: 60 });
+  const { pinned } = useHeadroom({ fixedAt: 60 });
 
   return (
     <AppShell

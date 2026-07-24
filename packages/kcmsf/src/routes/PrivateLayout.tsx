@@ -5,7 +5,7 @@ import { AuthProvider } from "../components/AuthProvider.tsx";
 import { PrivateHeader } from "../components/PrivateHeader.tsx";
 
 export const PrivateLayout = () => {
-  const pinned = useHeadroom({ fixedAt: 60 });
+  const { pinned } = useHeadroom({ fixedAt: 60 });
 
   return (
     <AuthProvider>
