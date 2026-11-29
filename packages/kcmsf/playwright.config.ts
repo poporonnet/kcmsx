@@ -33,6 +33,14 @@ export default defineConfig({
         viewport: DESKTOP_VIEWPORT,
       },
     },
+    {
+      name: "chrome",
+      use: {
+        ...devices["Desktop Chrome"],
+        channel: "chrome",
+        viewport: DESKTOP_VIEWPORT,
+      },
+    },
   ],
   webServer: {
     command:

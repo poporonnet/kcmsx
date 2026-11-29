@@ -13,6 +13,8 @@
     "test:ci": "vitest run --coverage.enabled=true",
     "test:vrt": "playwright test",
     "test:vrt:update": "playwright test --update-snapshots",
+    "test:vrt:chrome": "playwright test --project=chrome",
+    "test:vrt:chrome:update": "playwright test --project=chrome --update-snapshots",
     "check": "prettier --check \"src/**/*.{ts,tsx}\" \"vrt/**/*.ts\" playwright.config.ts && tsc -p . --noEmit && tsc -p tsconfig.vrt.json --noEmit",
     "start": "serve -p 4173 -s dist/"
   },

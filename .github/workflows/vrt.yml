@@ -1,0 +1,72 @@
+name: VRT (Windows Chrome)
+
+on:
+  pull_request:
+    paths:
+      - "packages/kcmsf/**"
+      - "packages/config/**"
+      - "pnpm-lock.yaml"
+      - ".github/workflows/vrt.yml"
+  workflow_dispatch:
+    inputs:
+      update_snapshots:
+        description: "Generate Windows Chrome VRT baseline snapshots and upload as artifact"
+        type: boolean
+        default: false
+
+jobs:
+  vrt_windows_chrome:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - run: npm i -g --force corepack
+      - run: corepack enable
+      - name: Setup Nodejs
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: "pnpm"
+
+      - name: Install packages
+        run: pnpm i --frozen-lockfile
+      - name: Install Chrome
+        run: pnpm -F kcmsf exec playwright install chrome
+
+      - name: Check baselines
+        id: baselines
+        run: echo "has_baselines=${{ hashFiles('packages/kcmsf/vrt/__snapshots__/chrome/win32/*.png') != '' }}" >> "$GITHUB_OUTPUT"
+
+      - name: Update snapshots
+        if: inputs.update_snapshots
+        run: pnpm test:vrt:chrome:update
+      - name: Upload snapshots
+        if: inputs.update_snapshots
+        uses: actions/upload-artifact@v7
+        with:
+          name: vrt-snapshots-chrome-win32
+          path: packages/kcmsf/vrt/__snapshots__/chrome/win32
+          if-no-files-found: error
+
+      - name: Run VRT
+        if: ${{ !inputs.update_snapshots && steps.baselines.outputs.has_baselines == 'true' }}
+        run: pnpm test:vrt:chrome
+
+      - name: Skip VRT
+        if: ${{ !inputs.update_snapshots && steps.baselines.outputs.has_baselines != 'true' }}
+        run: echo "::notice title=VRT skipped::packages/kcmsf/vrt/__snapshots__/chrome/win32/*.png does not exist yet. Generate it by running this workflow via workflow_dispatch with update_snapshots=true."
+
+      - name: Upload report
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: vrt-report-windows-chrome
+          path: |
+            packages/kcmsf/playwright-report
+            packages/kcmsf/test-results
+          if-no-files-found: ignore
