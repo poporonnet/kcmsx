@@ -42,12 +42,28 @@ export default [
   },
   {
     rules: {
-      ...vitest.configs.recommended.rules,
       ...reactHooks.configs.recommended.rules,
       "react-refresh/only-export-components": [
         "warn",
         { allowConstantExport: true },
       ],
+    },
+  },
+  {
+    files: ["src/**/*.{test,spec}.{ts,tsx}"],
+    rules: vitest.configs.recommended.rules,
+  },
+  {
+    files: ["playwright.config.ts", "vrt/**/*.ts"],
+    languageOptions: {
+      parserOptions: {
+        projectService: false,
+        project: "./tsconfig.vrt.json",
+        tsconfigRootDir: import.meta.dirname,
+      },
+      globals: {
+        ...globals.node,
+      },
     },
   },
 ];

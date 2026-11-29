@@ -18,6 +18,8 @@
     "lint": "pnpm frontend lint && pnpm backend lint",
     "test:backend": "pnpm backend t",
     "test:frontend": "pnpm frontend t",
+    "test:vrt": "pnpm frontend test:vrt",
+    "test:vrt:update": "pnpm frontend test:vrt:update",
     "setup": "pnpm -s cli run setup"
   },
   "version": "0.0.1",
