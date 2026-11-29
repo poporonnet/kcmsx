@@ -25,3 +25,8 @@ dist-ssr
 
 /coverage
 .eslintcache
+
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache

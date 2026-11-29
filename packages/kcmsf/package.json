@@ -6,12 +6,16 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "lint": "eslint --cache \"src/**/*.{ts,tsx}\" --report-unused-disable-directives",
+    "lint": "eslint --cache \"src/**/*.{ts,tsx}\" \"vrt/**/*.ts\" playwright.config.ts --report-unused-disable-directives",
     "preview": "vite preview",
     "format": "prettier --write .",
     "test": "vitest --watch --ui --coverage.enabled=true",
     "test:ci": "vitest run --coverage.enabled=true",
-    "check": "prettier --check \"src/**/*.{ts,tsx}\" && tsc -p . --noEmit",
+    "test:vrt": "playwright test",
+    "test:vrt:update": "playwright test --update-snapshots",
+    "test:vrt:chrome": "playwright test --project=chrome",
+    "test:vrt:chrome:update": "playwright test --project=chrome --update-snapshots",
+    "check": "prettier --check \"src/**/*.{ts,tsx}\" \"vrt/**/*.ts\" playwright.config.ts && tsc -p . --noEmit && tsc -p tsconfig.vrt.json --noEmit",
     "start": "serve -p 4173 -s dist/"
   },
   "dependencies": {
@@ -35,9 +39,11 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
     "@eslint/js": "^9.37.0",
+    "@playwright/test": "^1.65.1",
     "@testing-library/jest-dom": "^7.0.0",
     "@testing-library/react": "^16.0.0",
     "@testing-library/user-event": "^14.5.2",
+    "@types/node": "^24.19.4",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@typescript-eslint/eslint-plugin": "^8.0.0",

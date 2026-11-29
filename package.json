@@ -18,6 +18,10 @@
     "lint": "pnpm frontend lint && pnpm backend lint",
     "test:backend": "pnpm backend t",
     "test:frontend": "pnpm frontend t",
+    "test:vrt": "pnpm frontend test:vrt",
+    "test:vrt:update": "pnpm frontend test:vrt:update",
+    "test:vrt:chrome": "pnpm frontend test:vrt:chrome",
+    "test:vrt:chrome:update": "pnpm frontend test:vrt:chrome:update",
     "setup": "pnpm -s cli run setup"
   },
   "version": "0.0.1",
