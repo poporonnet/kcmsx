@@ -240,13 +240,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.0.0
-        version: 2.1.11(hono@4.13.19)
+        version: 2.1.11(hono@4.13.22)
       '@hono/zod-openapi':
         specifier: ^1.0.0
-        version: 1.6.3(hono@4.13.19)(zod@4.6.7)
+        version: 1.6.3(hono@4.13.22)(zod@4.6.7)
       '@hono/zod-validator':
         specifier: ^0.9.0
-        version: 0.9.1(hono@4.13.19)(zod@4.6.7)
+        version: 0.9.1(hono@4.13.22)(zod@4.6.7)
       '@mikuroxina/mini-fn':
         specifier: ^7.0.0
         version: 7.4.1
@@ -255,7 +255,7 @@ importers:
         version: 6.19.3(prisma@6.19.3(magicast@0.3.5)(typescript@6.0.3))(typescript@6.0.3)
       '@scalar/hono-api-reference':
         specifier: ^0.12.0
-        version: 0.12.25(hono@4.13.19)
+        version: 0.12.25(hono@4.13.22)
       config:
         specifier: workspace:^
         version: link:../config
@@ -264,7 +264,7 @@ importers:
         version: 0.28.2
       hono:
         specifier: ^4.0.0
-        version: 4.13.19
+        version: 4.13.22
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -458,13 +458,13 @@ importers:
     dependencies:
       '@hono/zod-validator':
         specifier: ^0.9.0
-        version: 0.9.1(hono@4.13.19)(zod@4.6.7)
+        version: 0.9.1(hono@4.13.22)(zod@4.6.7)
       config:
         specifier: workspace:^
         version: link:../config
       hono:
         specifier: ^4.5.4
-        version: 4.13.19
+        version: 4.13.22
       zod:
         specifier: ^4.0.0
         version: 4.6.7
@@ -2448,8 +2448,8 @@ packages:
   hermes-parser@0.25.1:
     resolution: {integrity: sha512-6pEjquH3rqaI6cYAXYPcz9MS4rY6R4ngRgrgfDshRptUZIc3lw0MCIJIGDj9++mfySOuPTHB4nrSW99BCvOPIA==}
 
-  hono@4.13.19:
-    resolution: {integrity: sha512-KmXvQAXwcAHV+muzbIwoJ23niEB5nMoDVr9WcRkU8mvjUECm/1+7v4Jgp7P7a+H6MLFrh+vXrGonGrGS+RQfkA==}
+  hono@4.13.22:
+    resolution: {integrity: sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q==}
     engines: {node: '>=16.9.0'}
 
   html-encoding-sniffer@7.0.0:
@@ -4003,21 +4003,21 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@hono/node-server@2.1.11(hono@4.13.19)':
+  '@hono/node-server@2.1.11(hono@4.13.22)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.22
 
-  '@hono/zod-openapi@1.6.3(hono@4.13.19)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.3(hono@4.13.22)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@4.13.19)(zod@4.6.7)
-      hono: 4.13.19
+      '@hono/zod-validator': 0.9.1(hono@4.13.22)(zod@4.6.7)
+      hono: 4.13.22
       openapi3-ts: 4.6.1
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@4.13.19)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@4.13.22)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.22
       zod: 4.6.7
 
   '@humanfs/core@0.19.2':
@@ -4341,10 +4341,10 @@ snapshots:
 
   '@scalar/helpers@0.20.0': {}
 
-  '@scalar/hono-api-reference@0.12.25(hono@4.13.19)':
+  '@scalar/hono-api-reference@0.12.25(hono@4.13.22)':
     dependencies:
       '@scalar/client-side-rendering': 0.4.24
-      hono: 4.13.19
+      hono: 4.13.22
 
   '@scalar/schemas@0.20.1':
     dependencies:
@@ -5427,7 +5427,7 @@ snapshots:
     dependencies:
       hermes-estree: 0.25.1
 
-  hono@4.13.19: {}
+  hono@4.13.22: {}
 
   html-encoding-sniffer@7.0.0:
     dependencies:
