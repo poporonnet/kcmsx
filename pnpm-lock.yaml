@@ -471,7 +471,7 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.0.0
-        version: 5.20261128.1
+        version: 5.20261129.1
       prettier:
         specifier: 3.10.1
         version: 3.10.1
@@ -480,7 +480,7 @@ importers:
         version: 4.3.0(prettier@3.10.1)(typescript@6.0.3)
       wrangler:
         specifier: ^4.0.0
-        version: 4.169.1(@cloudflare/workers-types@5.20261128.1)(@types/node@24.19.4)(vitest@4.1.12)
+        version: 4.169.1(@cloudflare/workers-types@5.20261129.1)(@types/node@24.19.4)(vitest@4.1.12)
 
 packages:
 
@@ -649,8 +649,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cloudflare/workers-types@5.20261128.1':
-    resolution: {integrity: sha512-1GwY0jj8lJU7QjaAq0JMETVcJL868XetjLpH05a1RcL+ggROf5KTWTlDuVdxljU2mPBcjY5KlA5snCbB6d31jg==}
+  '@cloudflare/workers-types@5.20261129.1':
+    resolution: {integrity: sha512-jBsVCaw85CI+Unqy3XTwWu/jdKeZaHX92plaSJ8Gh5qvNguOwyNqWYlwiJDDYjNEMv5hU2BCW0HuMKB6yisPgg==}
 
   '@cloudflare/workers-utils@0.59.0':
     resolution: {integrity: sha512-3H7Dp21Vok2KUI1NceDvHTgz0VtoP4o5z9miFLTVvVWyFQtINHTkXNWEouTOeNv9H+p/DmPOWpbxBY1PnwPE1Q==}
@@ -3771,7 +3771,7 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261127.1':
     optional: true
 
-  '@cloudflare/workers-types@5.20261128.1': {}
+  '@cloudflare/workers-types@5.20261129.1': {}
 
   '@cloudflare/workers-utils@0.59.0(vitest@4.1.12)':
     dependencies:
@@ -6348,7 +6348,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261127.1
       '@cloudflare/workerd-windows-64': 1.20261127.1
 
-  wrangler@4.169.1(@cloudflare/workers-types@5.20261128.1)(@types/node@24.19.4)(vitest@4.1.12):
+  wrangler@4.169.1(@cloudflare/workers-types@5.20261129.1)(@types/node@24.19.4)(vitest@4.1.12):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261127.1)
@@ -6364,7 +6364,7 @@ snapshots:
       unenv: 2.0.0-rc.24
       workerd: 1.20261127.1
     optionalDependencies:
-      '@cloudflare/workers-types': 5.20261128.1
+      '@cloudflare/workers-types': 5.20261129.1
       fsevents: 2.3.3
     transitivePeerDependencies:
       - '@types/node'
