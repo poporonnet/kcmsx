@@ -255,7 +255,7 @@ importers:
         version: 6.19.3(prisma@6.19.3(typescript@6.0.3))(typescript@6.0.3)
       '@scalar/hono-api-reference':
         specifier: ^0.12.0
-        version: 0.12.27(hono@4.13.23)
+        version: 0.12.28(hono@4.13.23)
       config:
         specifier: workspace:^
         version: link:../config
@@ -1354,26 +1354,26 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@scalar/client-side-rendering@0.4.26':
-    resolution: {integrity: sha512-kXiejhQ4lAj5vB51LcbboG1G3mTk1LkzP+3vKYlTqahOKHBT6k6IOCkwM6Skop3luNsJMT00PhQvgZb3LCYsYg==}
+  '@scalar/client-side-rendering@0.4.27':
+    resolution: {integrity: sha512-S7a3n/Vqh28wDca1tyh4M9K/iSX2RBMWe5BXsx5fbOiNxyw5oUOkwAc6ZxCd2ksXeupUrKUZ1l+5DBmABfeiEQ==}
     engines: {node: '>=22'}
 
   '@scalar/helpers@0.21.0':
     resolution: {integrity: sha512-nHjnvFOspXPRwxPh7lrykO2PhF1WrCtfPZa6dLqZt55+eIhfuFzacv3K/O1yLipvQ/vUbw0/2x2WXXoMDiCSDg==}
     engines: {node: '>=22'}
 
-  '@scalar/hono-api-reference@0.12.27':
-    resolution: {integrity: sha512-9rgFHUR0T/5n3gaO2x8CF4v8pymTtFNZE0xWGcU0Qhy7TvB491NDgORe2ehObTX0U2hiJS1EnboURocuPodWag==}
+  '@scalar/hono-api-reference@0.12.28':
+    resolution: {integrity: sha512-A2PqkAvaG8zMd5hi8nOUt+3Kt6ErQb2/q2Bvd12KAX/54GABwCWAqNk24DM+/JkJReKxarO4DMM2hon2MUG2Cw==}
     engines: {node: '>=22'}
     peerDependencies:
       hono: ^4.12.5
 
-  '@scalar/schemas@0.22.0':
-    resolution: {integrity: sha512-ir9MK2k+tY/vEtGbRPcLBVR4sXAozOQmGJWTan3nL6g9NPm1h8BPSh+tY3t+Jz1Di/lZ3qb4Sh0Uc1Ft/SESGg==}
+  '@scalar/schemas@0.22.1':
+    resolution: {integrity: sha512-cbB/fNQuVMNEBStv8mo4SG24cBE/gw5IXZ+tK4McczHdZdPqKsRlwCt/ckRWZoerl9zfsGHH5yhst7S4CijUQQ==}
     engines: {node: '>=22'}
 
-  '@scalar/types@0.34.0':
-    resolution: {integrity: sha512-Je+/3uKnJhGU4p4U0Zg+DmyYoldPhe8jKAlSzMk+lh7cKegV/gkPBfjgtWQ+yXiAfIUBe0vwISUI7aupGxKOIw==}
+  '@scalar/types@0.34.1':
+    resolution: {integrity: sha512-bamoN6HE41k8Gv8JFBZCgCdkPbGs26Qt7AEtoZZvNLI2fD7DqqgAlOEe2fBMzMw5UEjNt13tnIeIJdbQKdgNdg==}
     engines: {node: '>=22'}
 
   '@scalar/validation@0.6.9':
@@ -4295,27 +4295,27 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@scalar/client-side-rendering@0.4.26':
+  '@scalar/client-side-rendering@0.4.27':
     dependencies:
       '@scalar/helpers': 0.21.0
-      '@scalar/schemas': 0.22.0
-      '@scalar/types': 0.34.0
+      '@scalar/schemas': 0.22.1
+      '@scalar/types': 0.34.1
       '@scalar/validation': 0.6.9
 
   '@scalar/helpers@0.21.0': {}
 
-  '@scalar/hono-api-reference@0.12.27(hono@4.13.23)':
+  '@scalar/hono-api-reference@0.12.28(hono@4.13.23)':
     dependencies:
-      '@scalar/client-side-rendering': 0.4.26
+      '@scalar/client-side-rendering': 0.4.27
       hono: 4.13.23
 
-  '@scalar/schemas@0.22.0':
+  '@scalar/schemas@0.22.1':
     dependencies:
       '@scalar/helpers': 0.21.0
-      '@scalar/types': 0.34.0
+      '@scalar/types': 0.34.1
       '@scalar/validation': 0.6.9
 
-  '@scalar/types@0.34.0':
+  '@scalar/types@0.34.1':
     dependencies:
       '@scalar/helpers': 0.21.0
       nanoid: 6.0.2
