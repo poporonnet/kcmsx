@@ -184,7 +184,7 @@ settings:
 catalogs:
   default:
     '@typescript/native':
-      specifier: npm:typescript@^7.0.0
+      specifier: npm:typescript@^7.0.2
       version: 7.0.2
     typescript:
       specifier: npm:@typescript/typescript6@^6.0.2
