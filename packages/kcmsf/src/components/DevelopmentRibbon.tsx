@@ -12,9 +12,9 @@ export const DevelopmentRibbon = () => {
     >
       <Box
         pos="absolute"
-        top={38}
-        right={-56}
-        w={212}
+        top={40}
+        right={-40}
+        w={200}
         bg="orange"
         c="white"
         fz={14}
