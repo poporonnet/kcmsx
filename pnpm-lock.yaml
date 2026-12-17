@@ -236,11 +236,11 @@ importers:
         specifier: ^10.0.0
         version: 10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))
       prettier:
-        specifier: 3.10.2
-        version: 3.10.2
+        specifier: 3.10.3
+        version: 3.10.3
       prettier-plugin-organize-imports:
         specifier: ^4.0.0
-        version: 4.3.0(@typescript/typescript6@6.0.2)(prettier@3.10.2)
+        version: 4.3.0(@typescript/typescript6@6.0.2)(prettier@3.10.3)
       typescript:
         specifier: 'catalog:'
         version: '@typescript/typescript6@6.0.2'
@@ -312,11 +312,11 @@ importers:
         specifier: ^10.0.0
         version: 10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))
       prettier:
-        specifier: 3.10.2
-        version: 3.10.2
+        specifier: 3.10.3
+        version: 3.10.3
       prettier-plugin-organize-imports:
         specifier: ^4.0.0
-        version: 4.3.0(@typescript/typescript6@6.0.2)(prettier@3.10.2)
+        version: 4.3.0(@typescript/typescript6@6.0.2)(prettier@3.10.3)
       prisma:
         specifier: ^6.0.0
         version: 6.19.3(@typescript/typescript6@6.0.2)
@@ -454,11 +454,11 @@ importers:
         specifier: ^7.0.1
         version: 7.0.1(postcss@8.5.35)
       prettier:
-        specifier: 3.10.2
-        version: 3.10.2
+        specifier: 3.10.3
+        version: 3.10.3
       prettier-plugin-organize-imports:
         specifier: ^4.0.0
-        version: 4.3.0(@typescript/typescript6@6.0.2)(prettier@3.10.2)
+        version: 4.3.0(@typescript/typescript6@6.0.2)(prettier@3.10.3)
       serve:
         specifier: ^14.2.4
         version: 14.2.8(supports-color@10.2.2)
@@ -491,11 +491,11 @@ importers:
         specifier: ^5.0.0
         version: 5.20261210.1
       prettier:
-        specifier: 3.10.2
-        version: 3.10.2
+        specifier: 3.10.3
+        version: 3.10.3
       prettier-plugin-organize-imports:
         specifier: ^4.0.0
-        version: 4.3.0(prettier@3.10.2)(typescript@7.0.2)
+        version: 4.3.0(prettier@3.10.3)(typescript@7.0.2)
       wrangler:
         specifier: ^4.0.0
         version: 4.173.1(@types/node@26.6.12)(vitest@5.1.2)
@@ -2949,8 +2949,8 @@ packages:
       vue-tsc:
         optional: true
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -5771,17 +5771,17 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-organize-imports@4.3.0(@typescript/typescript6@6.0.2)(prettier@3.10.2):
+  prettier-plugin-organize-imports@4.3.0(@typescript/typescript6@6.0.2)(prettier@3.10.3):
     dependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
       typescript: '@typescript/typescript6@6.0.2'
 
-  prettier-plugin-organize-imports@4.3.0(prettier@3.10.2)(typescript@7.0.2):
+  prettier-plugin-organize-imports@4.3.0(prettier@3.10.3)(typescript@7.0.2):
     dependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
       typescript: 7.0.2
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   pretty-format@27.5.1:
     dependencies:
