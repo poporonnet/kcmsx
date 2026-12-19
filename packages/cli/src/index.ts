@@ -36,7 +36,7 @@ const generateSecrets = async () => {
   return secrets;
 };
 
-const generateKcmsEnv = (
+const generateServerEnv = (
   env: {
     adminUsername: string;
     adminPassword: string;
@@ -45,7 +45,7 @@ const generateKcmsEnv = (
   },
   secrets: string
 ) => {
-  const envPath = path.join(packagePath, "kcms/.env");
+  const envPath = path.join(packagePath, "server/.env");
   const envContent = `KCMS_ADMIN_USERNAME=${env.adminUsername}
 KCMS_ADMIN_PASSWORD=${env.adminPassword}
 KCMS_COOKIE_TOKEN_KEY=${env.cookieTokenKey}
@@ -109,7 +109,7 @@ const main = async () => {
       task: async () => {
         const secrets = await generateSecrets();
 
-        generateKcmsEnv(
+        generateServerEnv(
           {
             adminUsername,
             adminPassword,

@@ -58,8 +58,8 @@ pnpm lint
 # kcmsxの構造
 kcmsxは、モノレポを採用しており、packagesフォルダの中に、以下のパッケージが含まれています。
 - [config](./packages/config/) kcmsx各種パッケージのための共通の設定ファイルを記述するパッケージ
-- [kcms](./packages/kcms/) バックエンド
-- [kcmsf](./packages/kcmsf/) フロントエンド
+- [server](./packages/server/) バックエンド
+- [client](./packages/client/) フロントエンド
 - [mock](./packages/mock/) バックエンドが完成するまで暫定で使われていたmock
 
 ## [APIリファレンス](./api.md)
