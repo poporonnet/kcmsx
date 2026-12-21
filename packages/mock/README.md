@@ -17,7 +17,7 @@ pnpm install
 
 ### 開発用サーバの起動
 
-kcmsと同時に起動することはできません
+serverと同時に起動することはできません
 
 ```
 pnpm dev

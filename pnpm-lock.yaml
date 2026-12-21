@@ -248,7 +248,7 @@ importers:
         specifier: ^5.0.0
         version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(tsx@4.23.16)(yaml@2.9.1))
 
-  packages/kcms:
+  packages/server:
     dependencies:
       '@hono/node-server':
         specifier: ^2.0.0
@@ -330,7 +330,7 @@ importers:
         specifier: ^5.0.0
         version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(tsx@4.23.16)(yaml@2.9.1))
 
-  packages/kcmsf:
+  packages/client:
     dependencies:
       '@hello-pangea/dnd':
         specifier: ^18.0.0
