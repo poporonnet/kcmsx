@@ -1,21 +1,22 @@
 import { Option, Result } from '@mikuroxina/mini-fn';
 import { MainMatch, MainMatchID } from '../../model/main.js';
 import { MainMatchRepository, MatchIndexAndCourseIndex } from '../../model/repository.js';
+import { cloneMainMatch } from '../../utility/cloneMainMatch.js';
 
 export class DummyMainMatchRepository implements MainMatchRepository {
   private data: MainMatch[];
 
   constructor(data: MainMatch[] = []) {
-    this.data = data;
+    this.data = data.map(cloneMainMatch);
   }
 
   public async create(match: MainMatch): Promise<Result.Result<Error, void>> {
-    this.data.push(match);
+    this.data.push(cloneMainMatch(match));
     return Result.ok(undefined);
   }
 
   public async createBulk(matches: MainMatch[]): Promise<Result.Result<Error, void>> {
-    this.data.push(...matches);
+    this.data.push(...matches.map(cloneMainMatch));
     return Result.ok(undefined);
   }
 
@@ -24,17 +25,17 @@ export class DummyMainMatchRepository implements MainMatchRepository {
     if (!match) {
       return Option.none();
     }
-    return Option.some(match);
+    return Option.some(cloneMainMatch(match));
   }
 
   public async update(match: MainMatch): Promise<Result.Result<Error, void>> {
     const i = this.data.findIndex((m) => m.getID() === match.getID());
-    this.data[i] = match;
+    this.data[i] = cloneMainMatch(match);
     return Result.ok(undefined);
   }
 
   public async findAll(): Promise<Result.Result<Error, MainMatch[]>> {
-    return Result.ok(this.data);
+    return Result.ok(this.data.map(cloneMainMatch));
   }
 
   public async findMaxMatchIndexAll(): Promise<Result.Result<Error, MatchIndexAndCourseIndex[]>> {
@@ -60,6 +61,6 @@ export class DummyMainMatchRepository implements MainMatchRepository {
   }
 
   public clear(data: MainMatch[] = []) {
-    this.data = data;
+    this.data = data.map(cloneMainMatch);
   }
 }

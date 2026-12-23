@@ -22,7 +22,7 @@
     "@mantine/hooks": "^8.0.0",
     "@mantine/notifications": "8.3.18",
     "@mikuroxina/mini-fn": "^7.0.0",
-    "@tabler/icons-react": "3.57.0",
+    "@tabler/icons-react": "3.60.0",
     "config": "workspace:^",
     "embla-carousel-autoplay": "^8.0.0",
     "embla-carousel-react": "^8.0.0",
@@ -35,7 +35,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
     "@eslint/js": "^10.0.0",
-    "@testing-library/jest-dom": "^7.0.0",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.0.0",
     "@testing-library/user-event": "^14.5.2",
     "@types/react": "^19.0.0",
@@ -45,9 +45,9 @@
     "@typescript-eslint/parser": "^8.0.0",
     "@vitejs/plugin-react": "^6.0.0",
     "@vitejs/plugin-react-swc": "^4.0.0",
-    "@vitest/coverage-v8": "^4.0.0",
+    "@vitest/coverage-v8": "^5.0.0",
     "@vitest/eslint-plugin": "^1.4.0",
-    "@vitest/ui": "^4.0.0",
+    "@vitest/ui": "^5.0.0",
     "eslint": "10.17.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-react-hooks": "^7.0.0",
@@ -57,11 +57,11 @@
     "postcss": "^8.4.32",
     "postcss-preset-mantine": "^1.11.1",
     "postcss-simple-vars": "^7.0.1",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "prettier-plugin-organize-imports": "^4.0.0",
     "serve": "^14.2.4",
     "typescript": "catalog:",
     "vite": "^8.0.0",
-    "vitest": "^4.0.0"
+    "vitest": "^5.0.0"
   }
 }

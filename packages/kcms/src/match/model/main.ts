@@ -75,6 +75,10 @@ export class MainMatch {
     return new MainMatch(args);
   }
 
+  public static reconstruct(args: CreateMainMatchArgs) {
+    return new MainMatch(args);
+  }
+
   getID(): MainMatchID {
     return this.id;
   }
