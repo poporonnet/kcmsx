@@ -10,7 +10,7 @@ import { router } from "./routes/router.tsx";
 
 const theme = createTheme({
   fontFamily:
-    "Segoe UI, Inter, Avenir, Helvetica, Arial, Noto Sans JP, sans-serif"
+    "Segoe UI, Inter, Avenir, Helvetica, Arial, Noto Sans JP, sans-serif",
 });
 
 const App = () => {

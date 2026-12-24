@@ -26,5 +26,12 @@ export const Home = () => {
 };
 
 const HomeNavLink = ({ label, to }: { label: string; to: string }) => (
-  <RouterNavLink label={label} to={to} c="indigo" color="blue.6" active variant="subtle" />
+  <RouterNavLink
+    label={label}
+    to={to}
+    c="indigo"
+    color="blue.6"
+    active
+    variant="subtle"
+  />
 );
