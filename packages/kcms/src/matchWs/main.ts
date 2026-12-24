@@ -1,7 +1,7 @@
 // FIXME: 雑実装, API スキーマを書く, ドキュメント出力
 
+import { upgradeWebSocket } from '@hono/bun';
 import { Hono } from 'hono';
-import { upgradeWebSocket } from 'hono/bun';
 import { prismaClient } from '../adaptor';
 import { PrismaMainMatchRepository } from '../match/adaptor/prisma/mainMatchRepository';
 import { PrismaPreMatchRepository } from '../match/adaptor/prisma/preMatchRepository';

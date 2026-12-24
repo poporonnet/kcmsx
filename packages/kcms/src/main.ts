@@ -3,10 +3,10 @@ KCMS - Matz葉ガニロボコン 大会運営支援ツール
 (C) 2023-2024 Poporon Network & Other Contributors
 MIT License.
 */
+import { websocket } from '@hono/bun';
 import { Context, Hono } from 'hono';
 import { env } from 'hono/adapter';
 import { basicAuth } from 'hono/basic-auth';
-import { websocket } from 'hono/bun';
 import { except } from 'hono/combine';
 import { deleteCookie, setSignedCookie } from 'hono/cookie';
 import { HTTPException } from 'hono/http-exception';
