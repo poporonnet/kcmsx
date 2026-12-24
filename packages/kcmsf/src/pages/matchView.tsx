@@ -138,7 +138,7 @@ export const MatchView = () => {
                 onClick={flip}
                 variant="subtle"
                 size="compact-sm"
-                color="violet"
+                color="violet.6"
                 leftSection={<IconSwitchHorizontal size={14} />}
               >
                 左右を反転
